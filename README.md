@@ -1,86 +1,72 @@
-<div align="center">
- <img  src="https://i.ibb.co.com/HpnYHn22/github-header-image-2.png">
-</div>
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Tauhidul Islam, Frontend and Shopify Developer">
+</p>
 
+<p align="center">
+  <a href="https://tauhidulislam.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge" height="28" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/tauhidul-islam-s0212/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" height="28" alt="LinkedIn"></a>
+  <a href="https://x.com/TAUHIDULIS10407"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=FFFFFF" height="28" alt="X"></a>
+  <a href="https://www.facebook.com/tauhid.sakib.40"><img src="https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=FFFFFF" height="28" alt="Facebook"></a>
+</p>
 
-###
+## About me
 
-<h1 align="left">Hey 👋 I am Tauhidul Islam , Front-end web developer</h1>
+I turn ideas into clean, responsive interfaces with React, Next.js and Tailwind CSS, and build Shopify storefronts that support real advertising campaigns.
 
-###
+- 💼 Shopify Developer at **Scale Up Ads Agency**
+- 📍 Dhaka, Bangladesh (UTC+6)
+- 🤝 Open to freelance and full-time work
+- 🎯 Working towards becoming a skilled full-stack developer
 
-<h2 align="left">About me</h2>
+## Skills
 
-###
+<table>
+  <tr>
+    <td width="150"><b>Frontend</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" height="28" alt="React">
+      <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF" height="28" alt="Next.js">
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=FFFFFF" height="28" alt="TypeScript">
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000" height="28" alt="JavaScript">
+      <img src="https://img.shields.io/badge/Tailwind%20CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8" height="28" alt="Tailwind CSS">
+      <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=FFFFFF" height="28" alt="HTML">
+      <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=FFFFFF" height="28" alt="CSS">
+    </td>
+  </tr>
+  <tr>
+    <td width="150"><b>E-commerce</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Shopify-5E8E3E?style=for-the-badge&logo=shopify&logoColor=FFFFFF" height="28" alt="Shopify">
+      <img src="https://img.shields.io/badge/Liquid-0E7490?style=for-the-badge" height="28" alt="Liquid">
+      <img src="https://img.shields.io/badge/Theme%20customization-0F766E?style=for-the-badge" height="28" alt="Theme customization">
+      <img src="https://img.shields.io/badge/Custom%20sections-047857?style=for-the-badge" height="28" alt="Custom sections">
+    </td>
+  </tr>
+  <tr>
+    <td width="150"><b>Backend &amp; data</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=FFFFFF" height="28" alt="Firebase">
+      <img src="https://img.shields.io/badge/Supabase-1C1C1C?style=for-the-badge&logo=supabase&logoColor=3FCF8E" height="28" alt="Supabase">
+      <img src="https://img.shields.io/badge/Express.js-404040?style=for-the-badge&logo=express&logoColor=FFFFFF" height="28" alt="Express.js">
+      <img src="https://img.shields.io/badge/MongoDB-00684A?style=for-the-badge&logo=mongodb&logoColor=FFFFFF" height="28" alt="MongoDB">
+    </td>
+  </tr>
+  <tr>
+    <td width="150"><b>Tools</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=FFFFFF" height="28" alt="Git">
+      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=FFFFFF" height="28" alt="GitHub">
+      <img src="https://img.shields.io/badge/VS%20Code-0078D4?style=for-the-badge" height="28" alt="VS Code">
+      <img src="https://img.shields.io/badge/Figma-A259FF?style=for-the-badge&logo=figma&logoColor=FFFFFF" height="28" alt="Figma">
+    </td>
+  </tr>
+</table>
 
-<p align="left">Hello! My name is Tauhidul Islam, and I’m a passionate Web Developer with a deep love for building dynamic, user-friendly, and efficient web applications. My journey into programming started as a curious teenager fascinated by how websites and applications work. Over time, this curiosity evolved into a full-fledged passion and career goal. I specialize in front-end development and have experience working with technologies like HTML, CSS, JavaScript, React, and Tailwind CSS,Firebase & basic knowledge of backend technologies like expressjs, mongodb. Creating clean, responsive, and visually appealing designs is my forte. I enjoy turning complex ideas into functional, interactive web experiences.</p>
+## GitHub activity
 
-###
-
-<h3 align="left">👀 Current overview</h3>
-
-###
-
-<p align="left">✨ Creating bugs since: 2024<br>📚 I'm currently learning: Bootstrap, NEXT.js<br>🎯 Goals:  I want to be a skilled full stack developer</p>
-
-###
-
-<h3 align="left">💻 Technologies that I know</h3>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="50" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="50" alt="react logo"  />
-  <img width="12" />
- 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="50" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="50" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="50" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="50" alt="html5 logo"  />
-</div>
-
-###
-
-<h3 align="left">📫 Reach me out</h3>
-
-###
-
-<div align="left">
-  <a href="https://www.facebook.com/tauhid.sakib.40" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Facebook&logo=facebook&label=&color=1877F2&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="facebook logo"  />
-  </a>
-  <a href="https://x.com/TAUHIDULIS10407" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="twitter logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/tauhidul-islam-s0212/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-</div>
-
-
-
-  
-
-
-###
-###
-
-
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tsakib2000&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=react&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <a href="https://git.io/streak-stats">
-  <img src="https://nirzak-streak-stats.vercel.app?user=tsakib2000&theme=dark" height="150" alt="GitHub Streak" />
-</a>
-
- <img src="https://github-readme-stats.vercel.app/api/top-langs?username=tsakib2000&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-</div>
-
-###
+<p align="center">
+  <img src="assets/activity.svg" width="100%" alt="GitHub contributions per week over the last year">
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=tsakib2000&disable_animations=true&background=0f1513&border=1f2b27&ring=2dd4bf&fire=2dd4bf&currStreakLabel=2dd4bf&currStreakNum=ffffff&sideNums=ffffff&sideLabels=cbd5e1&dates=94a3b8&stroke=1f2b27" height="165" alt="GitHub contribution streak">
+</p>

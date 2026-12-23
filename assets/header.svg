@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Tauhidul Islam, Frontend and Shopify Developer">
+  <defs>
+    <radialGradient id="glow" cx="80%" cy="45%" r="60%">
+      <stop offset="0" stop-color="#14b8a6" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#14b8a6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="2" height="2" fill="#5eead4" opacity=".16"/>
+    </pattern>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="20" fill="#0d1210"/>
+  <rect width="1200" height="300" rx="20" fill="url(#dots)"/>
+  <rect width="1200" height="300" rx="20" fill="url(#glow)"/>
+  <g font-family="'Segoe UI',Helvetica,Arial,sans-serif">
+    <text x="72" y="104" font-size="24" fill="#94a3b8">Hello, I'm</text>
+    <text x="70" y="172" font-size="66" font-weight="700" fill="#ffffff">Tauhidul Islam</text>
+    <text x="72" y="222" font-size="28" fill="#2dd4bf">Frontend &amp; Shopify Developer</text>
+  </g>
+  <circle cx="985" cy="150" r="84" fill="#0f1513" stroke="url(#ring)" stroke-width="3"/>
+  <g fill="none" stroke="#5eead4" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M957 122l-30 28 30 28M1013 122l30 28-30 28M997 110l-24 80"/>
+  </g>
+</svg>
