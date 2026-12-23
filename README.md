@@ -40,6 +40,7 @@ I turn ideas into clean, responsive interfaces with React, Next.js and Tailwind 
       <img src="https://img.shields.io/badge/Liquid-0E7490?style=for-the-badge" height="28" alt="Liquid">
       <img src="https://img.shields.io/badge/Theme%20customization-0F766E?style=for-the-badge" height="28" alt="Theme customization">
       <img src="https://img.shields.io/badge/Custom%20sections-047857?style=for-the-badge" height="28" alt="Custom sections">
+      <img src="https://img.shields.io/badge/Shopify%20CLI-5E8E3E?style=for-the-badge&logo=shopify&logoColor=FFFFFF" height="28" alt="Shopify CLI">
     </td>
   </tr>
   <tr>
@@ -49,6 +50,13 @@ I turn ideas into clean, responsive interfaces with React, Next.js and Tailwind 
       <img src="https://img.shields.io/badge/Supabase-1C1C1C?style=for-the-badge&logo=supabase&logoColor=3FCF8E" height="28" alt="Supabase">
       <img src="https://img.shields.io/badge/Express.js-404040?style=for-the-badge&logo=express&logoColor=FFFFFF" height="28" alt="Express.js">
       <img src="https://img.shields.io/badge/MongoDB-00684A?style=for-the-badge&logo=mongodb&logoColor=FFFFFF" height="28" alt="MongoDB">
+    </td>
+  </tr>
+  <tr>
+    <td width="150"><b>AI tools</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=FFFFFF" height="28" alt="Claude Code">
+      <img src="https://img.shields.io/badge/OpenCode-27272A?style=for-the-badge&logo=opencode&logoColor=FFFFFF" height="28" alt="OpenCode">
     </td>
   </tr>
   <tr>
