@@ -13,7 +13,7 @@
 
 I turn ideas into clean, responsive interfaces with React, Next.js and Tailwind CSS, and build Shopify storefronts that support real advertising campaigns.
 
-- 💼 Shopify Developer at **Scale Up Ads Agency**
+- 💼 Shopify Executive at **Scale Up Ads Agency**
 - 📍 Dhaka, Bangladesh (UTC+6)
 - 🤝 Open to freelance and full-time work
 - 🎯 Working towards becoming a skilled full-stack developer
